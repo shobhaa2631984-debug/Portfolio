@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Khushi R – Student & Tech-Fashion Innovator from Mysuru. Building the future of fashion through technology." />
+  <meta name="keywords" content="Khushi R, portfolio, fashion technology, AI, student, Mysuru, AURA, Nayan360" />
+  <meta name="author" content="Khushi R" />
+  <title>Khushi R | Fashion × Technology</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Bubble Cursor Canvas -->
+  <canvas id="bubbleCanvas"></canvas>
+
+  <!-- Noise Overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" id="nav-logo">
+        <span class="logo-bracket">&lt;</span>KR<span class="logo-bracket">/&gt;</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#achievements" class="nav-link" data-section="achievements">Achievements</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="hero-glow hero-glow-3"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span>
+        Available for Collaborations
+      </div>
+
+      <div class="hero-name-wrap reveal-up delay-1">
+        <h1 class="hero-name">
+          <span class="name-line">Khushi</span>
+          <span class="name-line accent-gradient">R</span>
+        </h1>
+      </div>
+
+      <p class="hero-tagline reveal-up delay-2">
+        <span class="typed-text" id="typedText"></span><span class="cursor-blink">|</span>
+      </p>
+
+      <p class="hero-location reveal-up delay-3">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        Mysuru, Karnataka · Student
+      </p>
+
+      <div class="hero-cta reveal-up delay-4">
+        <a href="#projects" class="btn btn-primary" id="hero-cta-projects">
+          <span>View My Work</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-ghost" id="hero-cta-contact">Get in Touch</a>
+      </div>
+
+      <div class="hero-scroll-indicator reveal-up delay-5">
+        <span>Scroll</span>
+        <div class="scroll-line"><div class="scroll-dot"></div></div>
+      </div>
+    </div>
+
+    <!-- Floating Tags -->
+    <div class="floating-tags">
+      <div class="ftag ftag-1">Python</div>
+      <div class="ftag ftag-2">AI / ML</div>
+      <div class="ftag ftag-3">Fashion Tech</div>
+      <div class="ftag ftag-4">HTML · CSS</div>
+      <div class="ftag ftag-5">Deep Learning</div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">01 / About</span>
+        <h2 class="section-title">Who Am I?</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <p class="about-intro">
+            I'm <strong class="glow-text">Khushi R</strong> — a first-year B.E. student in Information Science &amp; Technology with AI at <em>Vidyavardhaka College of Engineering, Mysuru</em>.
+          </p>
+          <p>
+            My world exists at the intersection of <span class="highlight-purple">technology</span> and <span class="highlight-pink">creative expression</span>. I believe code isn't just logic — it's poetry, design, and a vehicle for transformation.
+          </p>
+          <p>
+            From leading teams at hackathons to building AI-powered safety systems and fashion platforms, I chase ideas that make a difference — one line of code at a time.
+          </p>
+
+          <div class="about-stats">
+            <div class="stat-card reveal-up delay-1">
+              <span class="stat-number">8.9</span>
+              <span class="stat-label">GPA</span>
+            </div>
+            <div class="stat-card reveal-up delay-2">
+              <span class="stat-number">2+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-card reveal-up delay-3">
+              <span class="stat-number">2+</span>
+              <span class="stat-label">Hackathons Led</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-edu reveal-right">
+          <div class="edu-card">
+            <div class="edu-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <div class="edu-content">
+              <h3>B.E. in Information Science Engineering</h3>
+              <p class="edu-field">Information Science &amp; Technology with Artificial Intelligence</p>
+              <p class="edu-college">Vidyavardhaka College of Engineering</p>
+              <div class="edu-meta">
+                <span class="edu-badge">2024 – 2028</span>
+                <span class="edu-badge edu-badge-gpa">GPA: 8.9</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-quote reveal-up delay-2">
+            <span class="quote-mark">"</span>
+            <p>I build fashion through technology — where creativity meets code, and every project is a step toward a new identity.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">02 / Skills</span>
+        <h2 class="section-title">My Toolkit</h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-category reveal-up delay-1">
+          <div class="skill-cat-icon programming">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3 class="skill-cat-title">Programming</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Java</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up delay-2">
+          <div class="skill-cat-icon web">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h3 class="skill-cat-title">Web</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up delay-3">
+          <div class="skill-cat-icon database">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <h3 class="skill-cat-title">Database</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">MySQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up delay-1">
+          <div class="skill-cat-icon tools">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3 class="skill-cat-title">Tools</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">VS Code</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up delay-2">
+          <div class="skill-cat-icon ai">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a2 2 0 0 1 2 2c0 .74-.4 1.39-1 1.73V7h1a7 7 0 0 1 7 7h1a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-1v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1H2a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h1a7 7 0 0 1 7-7h1V5.73c-.6-.34-1-.99-1-1.73a2 2 0 0 1 2-2z"/><circle cx="7.5" cy="14.5" r="1.5"/><circle cx="16.5" cy="14.5" r="1.5"/></svg>
+          </div>
+          <h3 class="skill-cat-title">AI / ML</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Machine Learning</span>
+            <span class="skill-tag">Deep Learning</span>
+            <span class="skill-tag">Ollama</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up delay-3">
+          <div class="skill-cat-icon soft">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3 class="skill-cat-title">Soft Skills</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Teamwork</span>
+            <span class="skill-tag">Communication</span>
+            <span class="skill-tag">Leadership</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">03 / Projects</span>
+        <h2 class="section-title">What I'm Building</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: AURA -->
+        <div class="project-card reveal-up delay-1" id="project-aura">
+          <div class="project-card-inner">
+            <div class="project-glow"></div>
+            <div class="project-header">
+              <div class="project-category">Fashion · Creative</div>
+              <div class="project-status in-progress">
+                <span class="status-dot"></span> In Progress
+              </div>
+            </div>
+            <h3 class="project-title">AURA</h3>
+            <p class="project-one-liner">A platform where budding fashion designers can create their dream</p>
+            <p class="project-desc">
+              This project represents <em>change, growth, and artistic rebirth</em>. It shows how creativity can transform struggles into something meaningful and beautiful. Every creation is a step toward a new identity.
+            </p>
+            <div class="project-tech">
+              <span class="tech-pill">HTML</span>
+              <span class="tech-pill">CSS</span>
+              <span class="tech-pill">Python</span>
+            </div>
+            <div class="project-links">
+              <span class="project-link-disabled">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                GitHub – Coming Soon
+              </span>
+              <span class="project-link-disabled">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live – Planned
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Nayan360 -->
+        <div class="project-card reveal-up delay-2" id="project-nayan360">
+          <div class="project-card-inner">
+            <div class="project-glow project-glow-blue"></div>
+            <div class="project-header">
+              <div class="project-category">Safety · AI</div>
+              <div class="project-status in-progress">
+                <span class="status-dot"></span> In Progress
+              </div>
+            </div>
+            <h3 class="project-title">Nayan360</h3>
+            <p class="project-one-liner">Turning delayed responses into instant action with AI-driven emergency detection</p>
+            <p class="project-desc">
+              An AI-powered emergency detection system that identifies accidents, injuries, and distress in real time using smart surveillance. Verifies incidents with high accuracy, captures secure evidence with location data, and <em>reduces response time from minutes to seconds</em>.
+            </p>
+            <div class="project-tech">
+              <span class="tech-pill">Python</span>
+              <span class="tech-pill">Deep Learning</span>
+              <span class="tech-pill">Ollama</span>
+            </div>
+            <div class="project-links">
+              <span class="project-link-disabled">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                GitHub – Coming Soon
+              </span>
+              <span class="project-link-disabled">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Demo – Not Available
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS SECTION ===== -->
+  <section class="section section-alt" id="achievements">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">04 / Achievements</span>
+        <h2 class="section-title">Milestones</h2>
+      </div>
+
+      <div class="achievements-grid">
+
+        <!-- Hackathons -->
+        <div class="achievement-group reveal-left">
+          <div class="ach-group-header">
+            <div class="ach-icon hackathon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3>Hackathons</h3>
+          </div>
+
+          <div class="ach-timeline">
+            <div class="ach-item reveal-up delay-1">
+              <div class="ach-dot"></div>
+              <div class="ach-content">
+                <h4>Innovatite Hackathon</h4>
+                <span class="ach-role">Team Leader</span>
+                <p>Idea creator — led design and documentation for the team.</p>
+              </div>
+            </div>
+            <div class="ach-item reveal-up delay-2">
+              <div class="ach-dot"></div>
+              <div class="ach-content">
+                <h4>Hackshetra</h4>
+                <span class="ach-role">Team Leader</span>
+                <p>Developed backend and AI components driving the team's solution.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Leadership -->
+        <div class="achievement-group reveal-right">
+          <div class="ach-group-header">
+            <div class="ach-icon leadership">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Leadership</h3>
+          </div>
+
+          <div class="ach-timeline">
+            <div class="ach-item reveal-up delay-1">
+              <div class="ach-dot ach-dot-pink"></div>
+              <div class="ach-content">
+                <h4>Team Lead — Multiple Hackathons</h4>
+                <span class="ach-role">Leadership</span>
+                <p>Consistently led cross-functional teams from ideation to execution.</p>
+              </div>
+            </div>
+            <div class="ach-item reveal-up delay-2">
+              <div class="ach-dot ach-dot-pink"></div>
+              <div class="ach-content">
+                <h4>Core Team Member — Swara Club</h4>
+                <span class="ach-role">Event Organization</span>
+                <p>Organized and coordinated college events as a core team member.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">05 / Contact</span>
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="section-sub">Have an idea? Want to collaborate? I'd love to hear from you.</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-info reveal-left">
+          <div class="contact-links">
+            <a href="mailto:shobhaa2631984@gmail.com" class="contact-link-card" id="contact-email">
+              <div class="cl-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="cl-content">
+                <span class="cl-label">Email</span>
+                <span class="cl-value">shobhaa2631984@gmail.com</span>
+              </div>
+              <svg class="cl-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+
+            <a href="https://www.linkedin.com/in/khushi-r-087509331" target="_blank" rel="noopener" class="contact-link-card" id="contact-linkedin">
+              <div class="cl-icon cl-icon-linkedin">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </div>
+              <div class="cl-content">
+                <span class="cl-label">LinkedIn</span>
+                <span class="cl-value">khushi-r-087509331</span>
+              </div>
+              <svg class="cl-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+
+            <a href="https://github.com/shobhaa2631984-debug" target="_blank" rel="noopener" class="contact-link-card" id="contact-github">
+              <div class="cl-icon cl-icon-github">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              </div>
+              <div class="cl-content">
+                <span class="cl-label">GitHub</span>
+                <span class="cl-value">shobhaa2631984-debug</span>
+              </div>
+              <svg class="cl-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal-right">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="form-name">Your Name</label>
+              <input type="text" id="form-name" name="name" placeholder="Jane Doe" required autocomplete="name" />
+              <span class="form-error" id="error-name"></span>
+            </div>
+            <div class="form-group">
+              <label for="form-email">Email Address</label>
+              <input type="email" id="form-email" name="email" placeholder="jane@example.com" required autocomplete="email" />
+              <span class="form-error" id="error-email"></span>
+            </div>
+            <div class="form-group">
+              <label for="form-subject">Subject</label>
+              <input type="text" id="form-subject" name="subject" placeholder="Collaboration Idea" required />
+              <span class="form-error" id="error-subject"></span>
+            </div>
+            <div class="form-group">
+              <label for="form-message">Message</label>
+              <textarea id="form-message" name="message" rows="5" placeholder="Tell me about your idea..." required></textarea>
+              <span class="form-error" id="error-message"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="form-submit">
+              <span id="btn-text">Send Message</span>
+              <svg id="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"/><path d="M22 2L15 22 11 13 2 9l20-7z"/></svg>
+            </button>
+            <div class="form-success" id="form-success">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <span class="logo-bracket">&lt;</span>KR<span class="logo-bracket">/&gt;</span>
+        </div>
+        <p class="footer-copy">© 2025 Khushi R · Built with passion in Mysuru</p>
+        <p class="footer-note">Designed &amp; Coded by Khushi R</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
